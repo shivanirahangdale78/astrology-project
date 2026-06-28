@@ -1,0 +1,727 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#07091d;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+button{
+    cursor:pointer;
+    border:none;
+    outline:none;
+    transition:.4s;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+
+    background:rgba(8,10,30,.85);
+
+    backdrop-filter:blur(15px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.nav-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:80px;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#FFD700;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+.nav-links a{
+
+    font-size:16px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#FFD700;
+
+}
+
+.nav-links .active{
+
+    color:#FFD700;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+
+    linear-gradient(rgba(6,8,25,.80),rgba(6,8,25,.80)),
+
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.hero-content{
+
+    max-width:850px;
+
+}
+
+.hero-tag{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    background:#6d28d9;
+
+    border-radius:30px;
+
+    margin-bottom:25px;
+
+}
+
+.hero h1{
+
+    font-size:62px;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    color:#ddd;
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.primary-btn{
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    background:#FFD700;
+
+    color:#111;
+
+    font-weight:600;
+
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.secondary-btn{
+
+    padding:15px 35px;
+
+    border:2px solid #FFD700;
+
+    border-radius:40px;
+
+    background:transparent;
+
+    color:#FFD700;
+
+}
+
+.secondary-btn:hover{
+
+    background:#FFD700;
+
+    color:#111;
+
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+section{
+
+    padding:100px 0;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.section-description{
+
+    text-align:center;
+
+    color:#bbb;
+
+    max-width:700px;
+
+    margin:auto auto 60px;
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:48px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.nav-links{
+
+display:none;
+
+}
+
+.hero h1{
+
+font-size:35px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+section h2{
+
+font-size:32px;
+
+}
+
+}
+
+/*=========================
+ SERVICES
+==========================*/
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:50px;
+}
+
+.service-card{
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.08);
+padding:35px 25px;
+border-radius:20px;
+transition:.4s;
+text-align:center;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(255,215,0,.25);
+border-color:#FFD700;
+}
+
+.service-card h1{
+font-size:45px;
+margin-bottom:15px;
+}
+
+.service-card h3{
+margin-bottom:15px;
+font-size:24px;
+color:#FFD700;
+}
+
+.service-card p{
+color:#ccc;
+line-height:1.8;
+margin-bottom:20px;
+}
+
+.service-card button{
+padding:12px 28px;
+border-radius:30px;
+background:#FFD700;
+font-weight:600;
+color:#111;
+}
+
+.service-card button:hover{
+background:#fff;
+}
+
+/*=========================
+ HOROSCOPE
+==========================*/
+
+.horoscope-section{
+background:#0d122c;
+}
+
+.horoscope-section h2{
+margin-bottom:20px;
+}
+
+/*=========================
+ TAROT
+==========================*/
+
+.tarot{
+background:#080b20;
+}
+
+/*=========================
+ WHY CHOOSE US
+==========================*/
+
+.why-us{
+background:#0b0f28;
+}
+
+.why-us .service-card{
+text-align:center;
+}
+
+.why-us .service-card h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+/*=========================
+ ZODIAC
+==========================*/
+
+.zodiac{
+background:#090d22;
+}
+
+.zodiac-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+margin-top:60px;
+
+}
+
+.zodiac-card{
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+padding:30px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+.zodiac-card:hover{
+
+transform:translateY(-10px);
+
+border-color:#FFD700;
+
+box-shadow:0 0 25px rgba(255,215,0,.25);
+
+}
+
+.zodiac-icon{
+
+font-size:60px;
+
+display:block;
+
+margin-bottom:20px;
+
+}
+
+.zodiac-card h3{
+
+color:#FFD700;
+
+margin-bottom:10px;
+
+font-size:28px;
+
+}
+
+.zodiac-card h5{
+
+margin-bottom:15px;
+
+color:#bbb;
+
+}
+
+.zodiac-card p{
+
+color:#ddd;
+
+line-height:1.8;
+
+margin-bottom:20px;
+
+}
+
+.zodiac-card button{
+
+padding:12px 28px;
+
+border-radius:30px;
+
+background:#FFD700;
+
+font-weight:600;
+
+}
+
+/*=========================
+ APPOINTMENT
+==========================*/
+
+.appointment{
+background:#0d1028;
+}
+
+.appointment-form{
+max-width:750px;
+margin:50px auto 0;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea{
+width:100%;
+padding:18px;
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.1);
+border-radius:12px;
+color:#fff;
+font-size:16px;
+outline:none;
+}
+
+.appointment-form input::placeholder,
+.appointment-form textarea::placeholder{
+color:#ccc;
+}
+
+.appointment-form select{
+color:#ccc;
+}
+
+.appointment-form option{
+background:#111827;
+color:#fff;
+}
+
+.appointment-form button{
+padding:16px;
+background:#FFD700;
+color:#111;
+font-weight:700;
+border-radius:12px;
+font-size:18px;
+}
+
+.appointment-form button:hover{
+background:#fff;
+transform:translateY(-4px);
+}
+
+/*=========================
+ TESTIMONIALS
+==========================*/
+
+.testimonials{
+background:#090b20;
+}
+
+/*=========================
+ FAQ
+==========================*/
+
+.faq{
+background:#0f1430;
+}
+
+.faq .service-card{
+text-align:left;
+margin-bottom:20px;
+}
+
+.faq .service-card h3{
+margin-bottom:10px;
+}
+
+/*=========================
+ CONTACT
+==========================*/
+
+.contact{
+background:#080b20;
+}
+
+.contact-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+margin-top:50px;
+}
+
+.contact-info{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.contact-card{
+display:flex;
+align-items:center;
+gap:20px;
+padding:20px;
+background:rgba(255,255,255,.06);
+border-radius:15px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.contact-card svg{
+font-size:28px;
+color:#FFD700;
+}
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:18px;
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.1);
+border-radius:12px;
+color:#fff;
+outline:none;
+}
+
+.contact-form textarea{
+resize:none;
+}
+
+.contact-form button{
+padding:16px;
+background:#FFD700;
+color:#111;
+font-weight:700;
+border-radius:12px;
+}
+
+/*=========================
+ FOOTER
+==========================*/
+
+.footer{
+background:#040611;
+padding:70px 20px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.08);
+}
+
+.footer h2{
+font-size:34px;
+color:#FFD700;
+margin-bottom:20px;
+}
+
+.footer p{
+color:#bdbdbd;
+margin:10px 0;
+line-height:1.8;
+}
+
+.footer hr{
+margin:30px auto;
+border:none;
+height:1px;
+background:rgba(255,255,255,.08);
+width:80%;
+}
+
+/*=========================
+ RESPONSIVE
+==========================*/
+
+@media(max-width:768px){
+
+.contact-wrapper{
+grid-template-columns:1fr;
+}
+
+.appointment-form{
+padding:0 10px;
+}
+
+.contact-form{
+padding:0;
+}
+
+.contact-card{
+flex-direction:column;
+text-align:center;
+}
+
+.service-grid,
+.zodiac-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.logo{
+font-size:22px;
+}
+
+}
